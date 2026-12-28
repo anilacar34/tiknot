@@ -1,0 +1,82 @@
+{
+  "name": "tiknot",
+  "productName": "Tiknot",
+  "version": "1.0.0",
+  "description": "Short notes with reminders. Tick it, done.",
+  "author": "Anıl Acar",
+  "license": "MIT",
+  "repository": "github:anilacar34/tiknot",
+  "homepage": "https://tiknot.onlinecs.org",
+  "private": true,
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "vitest run",
+    "dist": "electron-vite build && electron-builder --publish never",
+    "smoke": "node build/smoke.mjs"
+  },
+  "build": {
+    "appId": "org.onlinecs.tiknot",
+    "files": [
+      "out/**",
+      "build/icon.png",
+      "licenses/**"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "publish": null,
+    "linux": {
+      "target": "AppImage",
+      "category": "Office",
+      "icon": "build/icon.png",
+      "syncDesktopName": true,
+      "artifactName": "tiknot-linux-x64.${ext}"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png",
+      "artifactName": "tiknot-windows-x64.${ext}"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "build/icon.png",
+      "category": "public.app-category.productivity",
+      "artifactName": "tiknot-macos.${ext}",
+      "identity": "-",
+      "hardenedRuntime": false
+    }
+  },
+  "devDependencies": {
+    "@fontsource/baloo-2": "^5.3.1",
+    "@fontsource/comic-relief": "^5.3.1",
+    "@tiptap/core": "^3.35.3",
+    "@tiptap/extension-code-block": "^3.35.3",
+    "@tiptap/extension-code-block-lowlight": "^3.35.3",
+    "@tiptap/extension-list": "^3.35.3",
+    "@tiptap/extension-table": "^3.35.3",
+    "@tiptap/extensions": "^3.35.3",
+    "@tiptap/markdown": "^3.35.3",
+    "@tiptap/pm": "^3.35.3",
+    "@tiptap/starter-kit": "^3.35.3",
+    "@tiptap/vue-3": "^3.35.3",
+    "@types/node": "^26.6.12",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "highlight.js": "^11.13.0",
+    "jsdom": "^31.3.0",
+    "lowlight": "^3.3.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2",
+    "vue": "^3.5.48",
+    "vue-tsc": "^3.4.4",
+    "yaml": "^2.9.1"
+  },
+  "desktopName": "tiknot.desktop"
+}

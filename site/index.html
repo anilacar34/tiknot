@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tick it, done. · Tiknot</title>
+<meta name="description" content="Tiknot is a to-do list where every item can hold a real note. Reminders, priorities and 20 themes, offline on Linux, Windows and macOS.">
+<meta property="og:title" content="Tiknot: Tick it, done.">
+<meta property="og:description" content="A to-do list where every item can hold a real note. Free and open source.">
+<meta property="og:url" content="https://tiknot.onlinecs.org/">
+<meta property="og:site_name" content="onlinecs">
+<meta property="og:image" content="https://tiknot.onlinecs.org/img/themes/light.webp">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="icon" type="image/png" href="img/icon32.png">
+<link rel="apple-touch-icon" href="img/icon180.png">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./"><img src="logo.svg" alt=""><span>Tiknot</span></a>
+    <nav>
+      <a class="hide-sm" href="#features" data-i18n="nav.features">Features</a>
+      <a class="hide-sm" href="#download" data-i18n="nav.download">Download</a>
+      <a href="https://github.com/anilacar34/tiknot">GitHub</a>
+      <span class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en">EN</button><button type="button" data-lang="tr">TR</button>
+      </span>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1 lang="en">Tick it, <em>done.<svg viewBox="0 0 60 7" preserveAspectRatio="none" aria-hidden="true"><path d="M2 4C18 1 40 1 58 3"/></svg></em></h1>
+      <p class="lead" data-i18n="hero.lead">A to-do list where every item can hold a real note. Write it down, set a reminder, tick it off. Everything stays in one file on your computer.</p>
+      <div class="cta">
+        <a class="btn p" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg><span data-i18n="hero.get">Get it for free</span></a>
+        <a class="btn" href="https://github.com/anilacar34/tiknot"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg><span data-i18n="hero.source">Source code</span></a>
+      </div>
+    </div>
+
+    <div class="try">
+      <p id="try-title" data-i18n="themes.title">Pick a theme and see the whole page change.</p>
+      <div class="swatches" id="swatches" role="group" aria-labelledby="try-title"></div>
+    </div>
+
+    <div class="shot">
+      <picture><source id="dark" srcset="img/themes/dark.webp" media="(prefers-color-scheme: dark)"><img id="shot" src="img/themes/light.webp" width="1180" height="800" alt="Tiknot with a list of prioritized notes on the left and an open note on the right"></picture>
+    </div>
+
+    <section id="features">
+      <p class="kicker" data-i18n="features.kicker">What you get</p>
+      <h2 data-i18n="features.title">Tick as you read.</h2>
+      <p class="sub" data-i18n="features.sub">The same cards you will use in the app. Go on, click one.</p>
+      <div class="grid">
+        <button type="button" class="card p4" aria-pressed="false"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></span><b data-i18n="f1.t">Real notes inside</b><span class="d" data-i18n="f1.d">Headings, checklists, tables, quotes and highlighted code, right behind each item.</span></button>
+        <button type="button" class="card p3" aria-pressed="false"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></span><b data-i18n="f2.t">Four priorities</b><span class="d" data-i18n="f2.d">Critical looks critical: the card, the tab and the page share its color.</span></button>
+        <button type="button" class="card p2" aria-pressed="false"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></span><b data-i18n="f3.t">Workspaces and tabs</b><span class="d" data-i18n="f3.d">Keep work and personal apart, each with its own open tabs.</span></button>
+        <button type="button" class="card p1" aria-pressed="false"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></span><b data-i18n="f4.t">Search everywhere</b><span class="d" data-i18n="f4.d">One box for every workspace. Completed notes show up only if you ask.</span></button>
+        <button type="button" class="card p3" aria-pressed="false"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></span><b data-i18n="f5.t">Easy to undo</b><span class="d" data-i18n="f5.d">Ticked by mistake? One click. Deleted? It waits in the trash until you empty it.</span></button>
+        <button type="button" class="card p1" aria-pressed="false"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></span><b data-i18n="f6.t">Yours, offline</b><span class="d" data-i18n="f6.d">One file on your disk. No account, no server, no telemetry.</span></button>
+        <button type="button" class="card p4" aria-pressed="false"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></span><b data-i18n="f7.t">To-dos and notes apart</b><span class="d" data-i18n="f7.d">Things to finish in one list, things to keep in the other. Notes live in folders you can drag around.</span></button>
+        <button type="button" class="card p2" aria-pressed="false"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></span><b data-i18n="f8.t">Quick note</b><span class="d" data-i18n="f8.d">A small window from anywhere, with a keyboard shortcut. Write it, save it, carry on.</span></button>
+        <button type="button" class="card p1" aria-pressed="false"><span class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></span><b data-i18n="f9.t">Links included</b><span class="d" data-i18n="f9.d">Attach a Jira issue or any web page. It shows as PROJ-123 or as the full address.</span></button>
+      </div>
+      <p class="left" id="left" role="status"></p>
+    </section>
+
+    <section>
+      <div class="split">
+        <img class="pic" src="img/reminders.webp?v=2" width="1100" height="961" loading="lazy" alt="Upcoming reminders grouped as overdue, tomorrow and next 7 days, with the reminder menu open">
+        <div>
+          <p class="kicker" data-i18n="rem.kicker">Reminders</p>
+          <h2 data-i18n="rem.title">It remembers, so you don’t have to.</h2>
+          <p class="sub" data-i18n="rem.sub">In an hour, tomorrow, in 5 days or on an exact date, once or on repeat: daily, weekdays, weekly or monthly. Close the window and Tiknot waits in the system tray, then sends a desktop notification when it is time. One list shows what is overdue and what comes next in the workspace you are in; notifications come from all of them.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="kicker" data-i18n="work.kicker">Built for daily use</p>
+      <h2 data-i18n="work.title">Hands on the keyboard.</h2>
+      <p class="sub" data-i18n-html="work.sub"><kbd>Ctrl</kbd>+<kbd>N</kbd> for a new note, <kbd>Ctrl</kbd>+<kbd>F</kbd> to search, <kbd>Ctrl</kbd>+<kbd>P</kbd> to jump to a note, <kbd>Ctrl</kbd>+<kbd>Tab</kbd> to move between tabs, <kbd>Ctrl</kbd>+<kbd>\</kbd> to fold the list away. Markdown works as you type. English and Turkish, switched on the fly.</p>
+    </section>
+
+    <section id="download">
+      <p class="kicker" data-i18n="dl.kicker">Download</p>
+      <h2 data-i18n="dl.title">Free, for your desktop.</h2>
+      <p class="sub" data-i18n-html="dl.sub">Updating keeps your notes: they live in your user folder, not in the app. Prefer to build it yourself? <a href="https://github.com/anilacar34/tiknot#development">Here is how</a>.</p>
+      <div class="dl">
+        <div class="card" data-os="linux">
+          <div class="os"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Linux</div>
+          <p data-i18n="dl.linux">AppImage: one file, nothing to install. Make it executable and run it.</p>
+          <a class="btn" href="https://github.com/anilacar34/tiknot/releases/latest/download/tiknot-linux-x64.AppImage">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg>
+            <span data-i18n="dl.get">Download</span>
+          </a>
+        </div>
+        <div class="card" data-os="windows">
+          <div class="os"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10.5 4.5v7H3Zm8.5-1.1L21 3v8.5h-9.5ZM3 12.5h7.5v7L3 18.5Zm8.5 0H21V21l-9.5-1.4Z"/></svg>Windows</div>
+          <p data-i18n="dl.windows">Installer for Windows 10 and 11. If Windows warns you, choose More info, then Run anyway.</p>
+          <a class="btn" href="https://github.com/anilacar34/tiknot/releases/latest/download/tiknot-windows-x64.exe">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg>
+            <span data-i18n="dl.get">Download</span>
+          </a>
+        </div>
+        <div class="card" data-os="mac">
+          <div class="os"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.8-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.3 1.3-2.6 1.3-2.7 0 0-2.5-1-2.4-3.9ZM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4Z"/></svg>macOS</div>
+          <p data-i18n="dl.mac">For Intel and Apple silicon. The first time, allow it under System Settings → Privacy &amp; Security.</p>
+          <a class="btn" href="https://github.com/anilacar34/tiknot/releases/latest/download/tiknot-macos.dmg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg>
+            <span data-i18n="dl.get">Download</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 onlinecs</span>
+    <a href="privacy.html" data-i18n="foot.privacy">Privacy</a>
+    <a href="terms.html" data-i18n="foot.terms">Terms</a>
+    <a href="mailto:acacardev@gmail.com" data-i18n="foot.contact">Contact</a>
+    <a href="https://github.com/anilacar34/tiknot" data-i18n="foot.source">Source code</a>
+    <span class="sp" data-i18n-html="foot.studio">An <a href="https://onlinecs.org">onlinecs</a> app · Also: <a href="https://cork.onlinecs.org">Cork</a>, <a href="https://nookjsoneditor.onlinecs.org">nookjson</a></span>
+  </footer>
+</div>
+
+<script>
+// id, Turkish and English name, mode, background, side, text, accent: the app's own themes
+const THEMES = [["light","Açık","Light","light","#ffffff","#f7f7f8","#2b2b2e","#7852ee"],["dark","Koyu","Dark","dark","#1f1f22","#27272a","#dcdcdf","#a78bfa"],["ck-cork","Kraft","Kraft","light","#fffcf7","#f5efe6","#2b211a","#8a5a33"],["mint","Nane","Mint","light","#fbfefc","#eef6f1","#1b3328","#11865b"],["latte","Sis","Mist","light","#eff1f5","#e6e9ef","#4c4f69","#8839ef"],["white","Beyaz","White","light","#ffffff","#f5f6f8","#1c2026","#2f6fde"],["apricot","Kayısı","Apricot","light","#fffcf7","#f7efe4","#3a2f25","#cf622a"],["solarized-light","Solarized","Solarized","light","#fdf6e3","#f2ebd6","#3d4f55","#2788cc"],["dawn","Şafak","Dawn","light","#faf4ed","#f2e9e1","#575279","#aa717c"],["ck-murdum","Mürdüm","Plum","dark","#231821","#191118","#f1e6ee","#e78bb9"],["ck-gece","Gece","Night","dark","#151c2c","#0e1320","#e4e9f5","#7aa2ff"],["oled","Siyah","Black","dark","#000000","#0b0b0c","#e8e8e8","#4cc2ff"],["graphite","Grafit","Graphite","dark","#17191e","#1e2127","#e3e6eb","#5b9cff"],["walnut","Ceviz","Walnut","dark","#1f1a16","#27211b","#efe6da","#f0913f"],["midnight","Midnight","Midnight","dark","#1a1b26","#16161e","#c0caf5","#7aa2f7"],["nord","Nord","Nord","dark","#2e3440","#292e39","#e5e9f0","#88c0d0"],["dracula","Dracula","Dracula","dark","#282a36","#21222c","#f8f8f2","#bd93f9"],["solarized-dark","Solarized koyu","Solarized dark","dark","#002b36","#00232c","#c5d1d1","#268bd2"],["gruvbox","Gruvbox","Gruvbox","dark","#282828","#1d2021","#ebdbb2","#fabd2f"],["mocha","Mocha","Mocha","dark","#1e1e2e","#181825","#cdd6f4","#cba6f7"]]
+const root = document.documentElement, cards = [...document.querySelectorAll('#features .card')], dark = document.getElementById('dark'), shot = document.getElementById('shot')
+let lang = 'en', theme = null
+try { theme = localStorage.getItem('theme') } catch {}
+// The app itself in the chosen theme; swapped once loaded, and only if it is still the chosen one
+function show(id) {
+  const next = new Image(), done = () => { if (id === theme) { dark.media = 'not all'; shot.src = next.src } }
+  next.src = `img/themes/${id}.webp`
+  next.decode().then(done, () => {})
+}
+function paint() {
+  const t = THEMES.find(x => x[0] === theme)
+  if (t) {
+    const [, , , mode, bg, side, fg, accent] = t
+    const mix = (a, n, b) => `color-mix(in srgb, ${a} ${n}%, ${b})`
+    const vars = { bg, surface: side, sunken: mix(fg, 8, side), line: mix(fg, 14, bg), fg, muted: mix(fg, 72, bg), accent, 'accent-fg': mode === 'dark' ? side : '#fff', 'accent-soft': mix(accent, 18, bg) }
+    for (const k in vars) root.style.setProperty('--' + k, vars[k])
+    root.style.colorScheme = mode
+    show(theme)
+  }
+  document.getElementById('swatches').innerHTML = THEMES.map(([id, tr, en, , bg, , , accent]) =>
+    `<button type="button" class="sw" data-theme="${id}" aria-pressed="${id === theme}"><i style="background:linear-gradient(135deg,${bg} 50%,${accent} 50%)"></i>${lang === 'tr' ? tr : en}</button>`).join('')
+}
+function count() {
+  const n = cards.filter(c => c.getAttribute('aria-pressed') === 'false').length, tr = lang === 'tr'
+  document.getElementById('left').textContent = n === cards.length ? '' : n ? (tr ? `${n} kaldı` : `${n} left`) : tr ? 'Hepsi bitti. Ne güzel his, değil mi?' : 'All done. Feels good, right?'
+}
+for (const c of cards) c.addEventListener('click', () => { c.setAttribute('aria-pressed', c.getAttribute('aria-pressed') === 'false'); count() })
+document.getElementById('swatches').addEventListener('click', e => {
+  const b = e.target.closest('[data-theme]')
+  if (!b) return
+  theme = b.dataset.theme
+  try { localStorage.setItem('theme', theme) } catch {}
+  paint(); document.querySelector(`[data-theme="${theme}"]`).focus({ preventScroll: true })
+})
+window.onLang = l => { lang = l; paint(); count() }
+window.I18N = { title: { en: 'Tick it, done. · Tiknot', tr: 'Tick it, done. · Tiknot' }, tr: {
+  "hero.lead": "Her maddesinin içine gerçek bir not yazabildiğin yapılacaklar listesi. Yaz, hatırlatma kur, bitince tikle. Her şey bilgisayarındaki tek bir dosyada kalır.",
+  "hero.get": "Ücretsiz edin",
+  "hero.source": "Kaynak kodu",
+  "features.kicker": "Neler var",
+  "features.title": "Okudukça tikle.",
+  "features.sub": "Uygulamada kullanacağın kartların aynısı. Birine tıkla bakalım.",
+  "rem.kicker": "Hatırlatmalar",
+  "rem.title": "Sen unut, o hatırlasın.",
+  "rem.sub": "Bir saat sonra, yarın, 5 gün sonra ya da belirli bir tarihte; bir kez ya da her gün, hafta içi, her hafta, her ay. Pencereyi kapatsan da Tiknot sistem tepsisinde bekler, zamanı gelince masaüstü bildirimi gönderir. Açık alandaki gecikenler ve sıradakiler tek listede; bildirimler bütün alanlardan gelir.",
+  "themes.title": "Bir tema seç, bütün sayfa değişsin.",
+  "work.kicker": "Her gün kullanmak için",
+  "work.title": "Elin klavyede kalsın.",
+  "work.sub": "Yeni not için <kbd>Ctrl</kbd>+<kbd>N</kbd>, aramak için <kbd>Ctrl</kbd>+<kbd>F</kbd>, adıyla nota gitmek için <kbd>Ctrl</kbd>+<kbd>P</kbd>, sekmeler arasında gezmek için <kbd>Ctrl</kbd>+<kbd>Tab</kbd>, listeyi kapatmak için <kbd>Ctrl</kbd>+<kbd>\\</kbd>. Markdown yazarken çalışır. Türkçe ve İngilizce, anında değişir.",
+  "dl.kicker": "İndir",
+  "dl.title": "Ücretsiz, masaüstün için.",
+  "dl.sub": "Güncellemek notlarını silmez: notlar uygulamada değil, kullanıcı klasöründe durur. Kendin derlemek istersen <a href=\"https://github.com/anilacar34/tiknot#development\">nasıl yapılacağı burada</a>.",
+  "dl.linux": "AppImage: tek dosya, kurulum istemez. Çalıştırma izni ver ve aç.",
+  "dl.get": "İndir",
+  "dl.windows": "Windows 10 ve 11 için kurulum dosyası. Windows uyarırsa Ek bilgi, ardından Yine de çalıştır.",
+  "dl.mac": "Intel ve Apple silicon için. İlk açılışta Sistem Ayarları → Gizlilik ve Güvenlik bölümünden izin ver.",
+  "f1.t": "İçinde gerçek not",
+  "f1.d": "Başlık, yapılacaklar, tablo, alıntı ve renkli kod, her maddenin hemen arkasında.",
+  "f2.t": "Dört önem derecesi",
+  "f2.d": "Kritik olan belli olur: kart, sekme ve sayfa aynı renge bürünür.",
+  "f3.t": "Alanlar ve sekmeler",
+  "f3.d": "İş ile kişisel ayrı durur, her birinin açık sekmeleri kendine ait.",
+  "f4.t": "Her yerde arama",
+  "f4.d": "Bütün alanlar için tek kutu. Tamamlananlar sen istersen çıkar.",
+  "f5.t": "Kolayca geri alınır",
+  "f5.d": "Yanlışlıkla mı tikledin? Tek tık. Sildin mi? Sen boşaltana kadar çöp kutusunda bekler.",
+  "f6.t": "Senin, çevrimdışı",
+  "f6.d": "Diskinde tek dosya. Hesap yok, sunucu yok, telemetri yok.",
+  "f7.t": "Yapılacaklar ve notlar ayrı",
+  "f7.d": "Bitecek işler bir listede, saklanacak notlar öbüründe. Notlar sürükleyip taşıyabildiğin klasörlerde durur.",
+  "f8.t": "Hızlı not",
+  "f8.d": "Nerede olursan ol, klavye kısayoluyla açılan küçük bir pencere. Yaz, kaydet, işine dön.",
+  "f9.t": "Linkiyle birlikte",
+  "f9.d": "Jira görevi ya da herhangi bir sayfa ekle. PROJ-123 diye kısa ya da tam adresiyle görünür."
+} }
+</script>
+<script src="lang.js"></script>
+</body>
+</html>
